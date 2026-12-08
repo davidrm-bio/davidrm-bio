@@ -13,3 +13,5 @@ understand complex biological data. Outside the lab, I enjoy running and spendin
     <source srcset="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=light&mode=levels&preset=githubred&animate=true&emptyColor=filled" media="(prefers-color-scheme: light)" />
     <img src="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=light&mode=levels&preset=githubred&animate=true&emptyColor=filled" width="846" height="132" style="height:auto" />
   </picture>
+
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=davidrm-bio&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_red)](https://github-stats-extended.vercel.app/api?username=davidrm-bio&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_red)
