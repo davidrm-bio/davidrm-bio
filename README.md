@@ -9,8 +9,7 @@ mechanisms that drive cardiac aging. My work integrates multi-omics technologies
 understand complex biological data. Outside the lab, I enjoy running and spending time with my family and friends.
 
   <picture>
-    <source srcset="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=dark&mode=mono&preset=githubred&animate=true&emptyColor=filled" media="(prefers-color-scheme: dark)" />
-    <source srcset="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=light&mode=mono&preset=githubred&animate=true&emptyColor=filled" media="(prefers-color-scheme: light)" />
-    <img src="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=light&mode=mono&preset=githubred&animate=true&emptyColor=filled" width="846" height="132" style="height:auto" />
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=dark&mode=levels&preset=none&animate=true&emptyColor=neutral" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=light&mode=levels&preset=none&animate=true&emptyColor=neutral" media="(prefers-color-scheme: light)" />
+    <img src="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=light&mode=levels&preset=none&animate=true&emptyColor=neutral" width="846" height="132" style="height:auto" />
   </picture>
-
