@@ -16,4 +16,13 @@ understand complex biological data. Outside the lab, I enjoy running and spendin
 
 ----
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=davidrm-bio&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_red)](https://github-stats-extended.vercel.app/api?username=davidrm-bio&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_red&width=400)[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=davidrm-bio&layout=compact&langs_count=6&theme=shadow_red)](https://github-stats-extended.vercel.app/api/top-langs?username=davidrm-bio&layout=compact&langs_count=6&theme=shadow_red&width=400)
+<p align="center">
+  <a href="https://github-stats-extended.vercel.app/api?username=davidrm-bio&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_red">
+    <img src="https://github-stats-extended.vercel.app/api?username=davidrm-bio&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_red" width="400" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=davidrm-bio&layout=compact&langs_count=6&theme=shadow_red">
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=davidrm-bio&layout=compact&langs_count=6&theme=shadow_red" width="300" />
+  </a>
+</p>
+
