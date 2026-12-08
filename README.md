@@ -8,10 +8,8 @@ I am currently pursuing a PhD in Bioinformatics at [Goethe University Frankfurt]
 mechanisms that drive cardiac aging. My work integrates multi-omics technologies, including single-cell and spatial transcriptomics. I enjoy coding in Python and R, building reproducible workflows, and experimenting with new tools and methods to better 
 understand complex biological data. Outside the lab, I enjoy running and spending time with my family and friends.
 
-<a href="https://gitcolors.vercel.app" target="_blank" rel="noopener">
   <picture>
-    <source srcset="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=dark&mode=levels&preset=none&animate=true&emptyColor=neutral" media="(prefers-color-scheme: dark)" />
-    <source srcset="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=light&mode=levels&preset=none&animate=true&emptyColor=neutral" media="(prefers-color-scheme: light)" />
-    <img src="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=light&mode=levels&preset=none&animate=true&emptyColor=neutral" width="846" height="132" style="height:auto" />
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=dark&mode=levels&preset=githubred&animate=true&emptyColor=filled" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=light&mode=levels&preset=githubred&animate=true&emptyColor=filled" media="(prefers-color-scheme: light)" />
+    <img src="https://gitcolors.vercel.app/api/svg?username=davidrm-bio&color=ef4444&theme=light&mode=levels&preset=githubred&animate=true&emptyColor=filled" width="846" height="132" style="height:auto" />
   </picture>
-</a>
