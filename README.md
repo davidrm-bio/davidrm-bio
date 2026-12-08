@@ -18,11 +18,11 @@ understand complex biological data. Outside the lab, I enjoy running and spendin
 
 <p align="center">
   <a href="https://github-stats-extended.vercel.app/api?username=davidrm-bio&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_red">
-    <img src="https://github-stats-extended.vercel.app/api?username=davidrm-bio&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_red" width="400" />
+    <img src="https://github-stats-extended.vercel.app/api?username=davidrm-bio&rank_icon=percentile&show_icons=true&include_all_commits=true&theme=shadow_red" width="200" />
   </a>
   &nbsp;&nbsp;
   <a href="https://github-stats-extended.vercel.app/api/top-langs?username=davidrm-bio&layout=compact&langs_count=6&theme=shadow_red">
-    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=davidrm-bio&layout=compact&langs_count=6&theme=shadow_red" width="300" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs?username=davidrm-bio&layout=compact&langs_count=6&theme=shadow_red" width="150" />
   </a>
 </p>
 
